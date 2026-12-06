@@ -1,0 +1,20 @@
+{
+  "name": "carbone_sdk",
+  "package": "carbone-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة carbone_sdk — مكتبة carbone_sdk للغة APL للغة APL",
+  "description": "مكتبة carbone_sdk للغة APL. كلمات عربية للغة APL تلف حزمة carbone_sdk.",
+  "entry": "carbone_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "carbone-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "carbone_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-carbone_sdk"
+}
